@@ -11,7 +11,7 @@ Message paste karein, risk score aur red flags dekhein. Roman Urdu aur English d
 
 ## Kese chalayein
 ```bash
-git clone https://github.com/APKA-USERNAME/scamshield-pk.git
+git clone https://github.com/umazia-0606/scamshield-pk.git
 cd scamshield-pk
 python3 -m venv venv
 source venv/bin/activate
